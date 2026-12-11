@@ -64,21 +64,19 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ory is an open source identity infrastructure platform providing OAuth2 and OpenID Connect (Hydra), identity and user management (Kratos), permissions and authorization (Keto), and a reverse proxy with policy enforcement (Oathkeeper).
+Ory is an open source identity infrastructure platform that provides a comprehensive suite of IAM solutions. It includes OAuth2 and OpenID Connect servers (Hydra), user management (Kratos), fine‑grained permissions and authorization (Keto), and a reverse‑proxy with policy enforcement (Oathkeeper). Ory offers both self‑hosted and cloud‑hosted deployments, serving millions of identities worldwide and supporting a vibrant global developer community with extensive documentation, SDKs, and integrations. The platform emphasizes security, scalability, and developer friendliness, enabling organizations to build authentication and authorization flows quickly and reliably.
 
-**Areas:** Authentication · Authorization · Identity · OpenID Connect · Open Source · Identity Federation
+**Areas:** Authentication · Authorization · Identity · OAuth · OpenID Connect · Open Source · Identity Federation
 
 ## Ory on APIs.io
 
 Everything profiled for Ory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ory/](https://apis.io/providers/ory/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (28)
 
-- [Ory Courier API](https://apis.io/apis/ory/ory-courier-api/) — APIs for managing email and SMS message delivery.
 - [Ory Frontend API](https://apis.io/apis/ory/ory-frontend-api/) — Endpoints used by frontend applications (e.g. Single-Page-App, Native Apps, Server Apps, ...) to manage a user's own profile.
 - [Ory Identity API](https://apis.io/apis/ory/ory-identity-api/) — APIs for managing identities.
 - [Ory Jwk API](https://apis.io/apis/ory/ory-jwk-api/) — JSON Web Keys
-- [Ory Metadata API](https://apis.io/apis/ory/ory-metadata-api/) — Service Metadata
 - [Ory Oidc API](https://apis.io/apis/ory/ory-oidc-api/) — OpenID Connect
 - [Ory Permission API](https://apis.io/apis/ory/ory-permission-api/) — The permission API from Ory — 4 operation(s) for permission.
 - [Ory Relationship API](https://apis.io/apis/ory/ory-relationship-api/) — The relationship API from Ory — 4 operation(s) for relationship.
@@ -97,6 +95,13 @@ Everything profiled for Ory is published on APIs.io rather than in this reposito
 - [Ory .well Known API](https://apis.io/apis/ory/ory-well-known-api/) — Well-Known Endpoints
 - [Ory Decisions API](https://apis.io/apis/ory/ory-decisions-api/) — The Decisions API from Ory — 1 operation(s) for decisions.
 - [Ory Rules API](https://apis.io/apis/ory/ory-rules-api/) — The Rules API from Ory — 2 operation(s) for rules.
+- [Ory Elements API](https://apis.io/apis/ory/ory-elements-api/) — The elements API from Ory, for elements.
+- [Ory Events API](https://apis.io/apis/ory/ory-events-api/) — The events API from Ory, for events.
+- [Ory Project API](https://apis.io/apis/ory/ory-project-api/) — The project API from Ory, for project.
+- [Ory Workspace API](https://apis.io/apis/ory/ory-workspace-api/) — The workspace API from Ory, for workspace.
+- [Ory Courier API](https://apis.io/apis/ory/ory-courier-api/) — APIs for managing email and SMS message delivery.
+- [Ory Metadata API](https://apis.io/apis/ory/ory-metadata-api/) — Service Metadata
+- [Ory API Keys API](https://apis.io/apis/ory/ory-api-keys-api/) — The API Keys API from Ory, for api keys.
 
 ### Published properties
 
@@ -113,6 +118,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Ory Agentic Access](https://apis.io/agentic-access/ory/ory-agentic-access/)
+
+#### JSON Schema (68)
+
+The data models the API reads and writes.
+
+- [HandledLoginRequest is the request payload used to accept a login request.](https://apis.io/schemas/ory/ory-accept-oauth2-login-request/)
+- [batchCheckPermissionBody](https://apis.io/schemas/ory/ory-batch-check-permission-body/)
+- [batchCheckPermissionResult](https://apis.io/schemas/ory/ory-batch-check-permission-result/)
+- [BatchCreateImportedApiKeysResponse](https://apis.io/schemas/ory/ory-batch-create-imported-api-keys-response/)
+- [CheckOPLSyntaxResponse represents the response for an OPL syntax check request.](https://apis.io/schemas/ory/ory-check-opl-syntax-result/)
+- [Check Permission Result](https://apis.io/schemas/ory/ory-check-permission-result/)
+- [createEventStreamBody](https://apis.io/schemas/ory/ory-create-event-stream-body/)
+- [createIdentityBody](https://apis.io/schemas/ory/ory-create-identity-body/)
+- [createJsonWebKeySet](https://apis.io/schemas/ory/ory-create-json-web-key-set/)
+- [createOrganizationOnboardingPortalLinkBody](https://apis.io/schemas/ory/ory-create-organization-onboarding-portal-link-body/)
+- [createRecoveryCodeForIdentityBody](https://apis.io/schemas/ory/ory-create-recovery-code-for-identity-body/)
+- [createRelationshipBody](https://apis.io/schemas/ory/ory-create-relationship-body/)
+- [CreateVerifiableCredentialRequestBody contains the request body to request a verifiable credential.](https://apis.io/schemas/ory/ory-create-verifiable-credential-request-body/)
+- [CreateWorkspaceApiKeyBody](https://apis.io/schemas/ory/ory-create-workspace-api-key-body/)
+- [Token derivation messages](https://apis.io/schemas/ory/ory-derive-token-request/)
+- [elementsConfiguration](https://apis.io/schemas/ory/ory-elements-configuration/)
+- [EventStream](https://apis.io/schemas/ory/ory-event-stream/)
+- [expandedPermissionTree](https://apis.io/schemas/ory/ory-expanded-permission-tree/)
+- [The health status of the service.](https://apis.io/schemas/ory/ory-health-status/)
+- [Identity represents an Ory Kratos identity](https://apis.io/schemas/ory/ory-identity/)
+- [IdentityInput](https://apis.io/schemas/ory/ory-identity-input/)
+- [ImportApiKeyRequest imports an external HMAC-based API key](https://apis.io/schemas/ory/ory-import-api-key-request/)
+- [ImportedApiKey](https://apis.io/schemas/ory/ory-imported-api-key/)
+- [introspectedOAuth2Token](https://apis.io/schemas/ory/ory-introspected-oauth2-token/)
+- [IssuedApiKey](https://apis.io/schemas/ory/ory-issued-api-key/)
+- …and 43 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ory Context](https://apis.io/jsonld/ory/ory-context/)
 
 #### Collections (28)
 
@@ -145,6 +187,12 @@ Postman and Open Collection request collections.
 - [Ory Hydra api oidc API](https://apis.io/collections/ory/open-ory-oidc-api/)
 - …and 3 more published on APIs.io
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ory API Rules](https://apis.io/rules/ory/ory-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -160,11 +208,12 @@ The permissions the API asks for.
 
 - [Ory Scopes](https://apis.io/scopes/ory/ory-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Ory Plans Pricing](https://apis.io/plans/ory/ory-plans-pricing/)
+- [Ory Price Estimates](https://apis.io/plans/ory/ory-price-estimates/)
 
 #### Rate limits (1)
 
@@ -184,23 +233,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ory.com)
 - [Documentation](https://www.ory.com/docs/)
+- [Getting started](https://www.ory.com/docs/network/getting-started)
 - [Blog](https://www.ory.com/blog/)
+- [Compliance](https://www.ory.com/security)
+- [Terms of service](https://www.ory.com/legal/tos)
+- [Privacy policy](https://www.ory.com/legal/privacy)
 - [GitHub](https://github.com/ory)
+- [Status](https://status.ory.com/)
 
 ## API Evangelist rating
 
-**Kin Score 45.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 61.7 |
-| Contract quality | 44.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 36.8 |
+| Discoverability | 68.3 |
+| Contract quality | 49.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 15.8 |
+| Access clarity | 42.6 |
 
-**Agent readiness 33.5** — agent-ready
+**Agent readiness 33.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -225,6 +279,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.4** — Horizontal (data, software, accessibility, platform)
 
